@@ -1,0 +1,18 @@
+config:
+  target: https://vsured.com
+
+  engines:
+    playwright: {}
+  processor: "./tests/stress.js"
+  phases:
+  -  name: first
+  -  duration: 10
+  -  arrivalRate: 5
+    
+    
+    
+    
+scenarios:
+   - flow:
+      - get:
+          url: "https://vsured.com"

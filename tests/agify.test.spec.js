@@ -4,8 +4,8 @@ test('Login', async ({page}) =>     {
 
 
     await page.goto('https://agify.io/login')
-    await page.getByPlaceholder('Email').fill('frycry1111@hotmail.com')
-    await page.locator('[type=password]').fill('Creative10*agify')
+    await page.getByPlaceholder('Email').fill('test11@hotmail.com')
+    await page.locator('[type=password]').fill('agify11*')
     await page.click('text=Sign in')
 
     await expect(page).toHaveTitle('Log in to manage your Agify.io account')
